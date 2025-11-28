@@ -1,0 +1,194 @@
+html {
+    height: 100%;
+    width: 100%;
+  }
+
+  * {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+  }
+
+.navegador {
+    
+        display: flex;
+        justify-content: space-between;
+        padding-right: 20px;
+        padding-left: 20px;
+        height: 90px;
+        font-size: 25px;
+        align-items: center;
+        background-color:rgb(255, 179, 205);
+        font-family: cursive;
+        color: black;
+}
+
+.pagines {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .logo {
+    padding-right: 20px;
+    height: 70px;
+  }
+
+  .nav-links {
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+  
+   .inici{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
+     'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 15px;
+    padding-right: 15px;
+   }
+
+   .titol{
+    padding: 20px;
+    width: 350px;
+    text-align: center;
+    border-radius: 10px;
+   }
+ 
+   .canva{
+    display: flex;
+    margin: auto;
+    margin-bottom: 40px;
+   }
+
+   .creatper {
+    height: 100px;
+    display: flex;
+    align-items: flex-end;
+    
+  }
+  .gos {
+    display: flex;
+    background-color:rgb(255, 179, 205);
+    justify-content: center;
+    align-items: center;
+    color: black;
+    font-family: cursive;
+    padding-right: 10px;
+    width: 100%;
+    margin-top: 50px;
+    font-size: 20px;
+    height: 80px;
+  }
+
+  .quatre{
+    background-color: rgb(202, 169, 233);
+  }
+
+  .mestre{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
+     'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+     display: flex;
+     justify-content: center;
+     padding-top: 60px;
+  }
+
+  .alta{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
+     'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+     display: flex;
+     justify-content: center;
+  }
+
+  .segarra{
+    display: flex;
+    margin: auto;
+    margin-bottom: 40px;
+    height: 400px;
+    margin-top:30px ;
+  }
+
+  .forner{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
+     'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+     display: flex;
+     justify-content: center;
+     padding-top: 80px;
+     font-size: 50px;
+  }
+
+  .Forn{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 
+    'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+     display: flex;
+     margin-top: 30px;
+     justify-content: center;
+  }
+  
+  .cab{
+    display: flex;
+    margin: auto;
+    margin-bottom: 40px;
+    height: 250px;
+    margin-top:30px ;
+  }
+
+  .yoga{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
+     'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+     display: flex;
+     justify-content: center;
+     padding-top: 40px;
+  }
+
+  .gym{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
+     'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+     display: flex;
+     margin-top: 30px;
+     justify-content: center
+  }
+
+  .bro{
+    display: flex;
+    margin: auto;
+    margin-bottom: 40px;
+    height: 250px;
+    margin-top:30px ;
+  }
+
+  .dos{
+    background-color: rgb(138, 202, 197);
+  }
+  
+  .cuiner{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
+     'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+     display: flex;
+     justify-content: center;
+     padding-top: 60px;
+     color: black;
+  }
+
+  .folls{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
+     'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+     display: flex;
+     justify-content: center;
+     margin-top: 30px;
+     color: black;
+  }
+
+  .un{
+    background-color: rgb(185, 180, 180);
+  }
+
+  .restau{
+    display: flex;
+    margin: auto;
+    margin-bottom: 40px;
+    height: 250px;
+    margin-top:30px ;
+  }
